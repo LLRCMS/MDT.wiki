@@ -1,4 +1,4 @@
-Welcome to the MDT wiki!
+* [[Installation|Installation]]
 Installation
 git clone https://github.com/LLRCMS/MDT.git
 cd MDT
