@@ -3,12 +3,12 @@ Installation
 > git clone https://github.com/LLRCMS/MDT.git  
 > cd MDT  
 `
-. ./torch.env  
-cd MDT  
-virtualenv -p python3 venv  
-source venv/bin/activate
-python3 -m pip install -e .
-python3 -m pip install opencv-python
+. ./torch.env   
+cd MDT   
+virtualenv -p python3 venv   
+source venv/bin/activate  
+python3 -m pip install -e .  
+python3 -m pip install opencv-python   
 `
 # Kernel compilation
 ``
